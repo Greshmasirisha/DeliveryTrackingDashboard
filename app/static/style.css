@@ -1,0 +1,130 @@
+/* ==============================================================================
+   LOGISTICS FLOW SYSTEM - ADVANCED INTERFACE PRODUCTION STYLESHEET
+   ============================================================================== */
+
+/* 1. APP BASE CONFIGURATION CONTRAST */
+.stApp {
+    background-color: #F8FAFC !important;
+}
+
+/* 2. PREMIUM DEEP CHARCOAL BLACK SIDEBAR GATEWAY DESIGN */
+[data-testid="stSidebar"] {
+    background-color: #0F172A !important; /* Rich Dark Charcoal Black */
+    border-right: 2px solid #1E293B !important;
+}
+
+/* 🔒 FIX: FORCE SIDEBAR RADIO BUTTON TEXT AND LABELS VISIBILITY */
+[data-testid="stSidebar"] label, 
+[data-testid="stSidebar"] p, 
+[data-testid="stSidebar"] .stMarkdown p,
+[data-testid="stSidebar"] div[data-testid="stWidgetLabel"] p,
+[data-testid="stSidebar"] span {
+    color: #F8FAFC !important; /* Solid Bright White/Slate-grey Contrast */
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+}
+
+/* Sidebar Branding Headers Text Parameters Mapping Controls */
+.sidebar-header-title {
+    color: #FFFFFF !important;
+    font-size: 1.6rem !important;
+    font-weight: 800 !important;
+    margin-bottom: 5px !important;
+}
+.sidebar-header-subtitle {
+    color: #94A3B8 !important;
+    font-size: 0.85rem !important;
+    font-weight: 400 !important;
+    margin-bottom: 20px !important;
+}
+
+/* 3. HEADINGS CONFIGURATIONS */
+h1 {
+    color: #0F172A !important;
+    font-weight: 800 !important;
+}
+
+/* 4. DYNAMIC HORIZONTAL TIMELINE STEPPER STRUCTURAL BAR LAYOUT RULES */
+.timeline-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    margin: 2rem auto;
+    padding: 0 40px;
+    max-width: 95%;
+}
+
+.timeline-track {
+    position: absolute;
+    top: 50%;
+    left: 40px;
+    right: 40px;
+    height: 6px;
+    background-color: #E2E8F0; /* Grey Inactive Baseline Track Line */
+    z-index: 1;
+    transform: translateY(-50%);
+    border-radius: 10px;
+}
+
+.timeline-progress-fill {
+    height: 100%;
+    background-color: #0F766E !important; /* Premium Active Teal Segment Fill Line */
+    border-radius: 10px;
+    transition: width 0.5s ease-in-out;
+}
+
+.timeline-node {
+    position: relative;
+    z-index: 2;
+    background-color: #FFFFFF;
+    border: 4px solid #94A3B8;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #475569;
+    transition: all 0.3s ease;
+}
+
+.timeline-node.active {
+    border-color: #0F766E !important;
+    background-color: #0F766E !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 0 0 6px rgba(15, 118, 110, 0.25);
+}
+
+.timeline-node.completed {
+    border-color: #0F766E !important;
+    background-color: #0F766E !important;
+    color: #FFFFFF !important;
+}
+
+.timeline-label-txt {
+    text-align: center !important;
+    font-size: 0.85rem !important;
+    font-weight: 700 !important;
+    color: #64748B !important;
+    text-transform: uppercase;
+}
+.lbl-active {
+    color: #0F766E !important; /* Active step label converts to Teal color grid */
+}
+
+/* 5. METRIC CARDS CONFIGURATION */
+div[data-testid="stMetricSimpleValue"] {
+    color: #0F766E !important;
+    font-weight: 800 !important;
+}
+
+/* 6. DATA TABLES AND FORMS DESIGN */
+div[data-testid="stForm"] {
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 14px !important;
+    background-color: #FFFFFF !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+}
